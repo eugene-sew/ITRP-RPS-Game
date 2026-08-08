@@ -6,3 +6,4 @@
 - Display winner at the end of a game round (when the user quits)
 
 NB: add the tie score to each player's score
+## Happy Hacking
